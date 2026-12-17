@@ -1,0 +1,12 @@
+
+streamlit
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+transformers>=4.48,<5
+faiss-cpu
+pypdf
+torch
+sentencepiece
